@@ -36,20 +36,3 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
-
-# --- Plots / images ---
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.svg
-*.pdf
-
-# --- Model artifacts ---
-*.pkl
-*.joblib
-*.ckpt
-*.weights
-*.h5
-Deep_Learning_Basics_Numpy.ipynb
-Desktop/
